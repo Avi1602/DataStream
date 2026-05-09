@@ -1,0 +1,57 @@
+{
+  "topics": [
+    {
+      "name": "ecommerce-events",
+      "partitions": 3,
+      "replication_factor": 1,
+      "config": {
+        "retention.ms": "604800000",
+        "cleanup.policy": "delete",
+        "compression.type": "snappy",
+        "max.message.bytes": "1048576"
+      }
+    },
+    {
+      "name": "clickstream-events",
+      "partitions": 3,
+      "replication_factor": 1,
+      "config": {
+        "retention.ms": "259200000",
+        "cleanup.policy": "delete",
+        "compression.type": "snappy",
+        "max.message.bytes": "1048576"
+      }
+    },
+    {
+      "name": "iot-sensor-events",
+      "partitions": 3,
+      "replication_factor": 1,
+      "config": {
+        "retention.ms": "604800000",
+        "cleanup.policy": "delete",
+        "compression.type": "snappy",
+        "max.message.bytes": "524288"
+      }
+    },
+    {
+      "name": "anomalies",
+      "partitions": 1,
+      "replication_factor": 1,
+      "config": {
+        "retention.ms": "2592000000",
+        "cleanup.policy": "compact",
+        "compression.type": "gzip"
+      }
+    },
+    {
+      "name": "aggregations",
+      "partitions": 1,
+      "replication_factor": 1,
+      "config": {
+        "retention.ms": "86400000",
+        "cleanup.policy": "delete",
+        "compression.type": "snappy"
+      }
+    }
+  ]
+}
